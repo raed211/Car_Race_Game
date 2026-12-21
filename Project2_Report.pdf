@@ -1,0 +1,61 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 2669 >>
+stream
+BT
+1 0 0 1 50 800 Tm /F2 16 Tf (Project 2 - Multiplayer 3D Racing Game \(Sky Racers\)) Tj
+1 0 0 1 50 779 Tm /F1 10 Tf (CS \(General\) Sec 1 | Track 1: World 4 - Level 2 \(4-2\) | Track 2: World 7 - Level 2 \(7-2\)) Tj
+1 0 0 1 50 754 Tm /F2 12 Tf (Team Members & Contributions) Tj
+1 0 0 1 50 737 Tm /F1 10 Tf (- Ahmed Mohamed Raed: Car controller, input system, split-screen cameras, movement/physics tuning.) Tj
+1 0 0 1 50 722 Tm /F1 10 Tf (- Ebrahim Hashem Mostafa: Track scene assembly, 3D asset integration, power-ups/track tiles, VFX setup.) Tj
+1 0 0 1 50 707 Tm /F1 10 Tf (- Ahmed Salah Ahmed: Checkpoints/respawn/lap system, race manager, HUD/UI menus, audio, report.) Tj
+1 0 0 1 50 682 Tm /F2 12 Tf (3D Assets & Sources \(real imported models\)) Tj
+1 0 0 1 50 665 Tm /F1 9 Tf (- Kenney Car Kit \(CC0\): https://kenney.nl/assets/car-kit  \(race-future.fbx, race.fbx, sedan-sports.fbx, hatchback-sports.fbx\)) Tj
+1 0 0 1 50 651 Tm /F1 9 Tf (- Kenney Racing Kit \(CC0\): https://kenney.nl/assets/racing-kit  \(road pieces, ramp, barriers, props, overhead, start/finish\)) Tj
+1 0 0 1 50 637 Tm /F1 9 Tf (- Audio: original simple SFX/WAVs generated for this project \(engine loop, pickup, collision, countdown, win\).) Tj
+1 0 0 1 50 623 Tm /F1 9 Tf (- Textures: included Kenney colormap/checkers textures from the kits.) Tj
+1 0 0 1 50 599 Tm /F2 12 Tf (Custom C# Scripts \(role of each\)) Tj
+1 0 0 1 50 582 Tm /F1 9 Tf (- RaceInput.cs: Reads P1/P2 keyboard input \(WASD / Arrow keys\) and pause key.) Tj
+1 0 0 1 50 568 Tm /F1 9 Tf (- ArcadeCarController.cs: Rigidbody car movement, steering, grip, boost/shield/slow/jump-pad states, VFX/SFX hooks.) Tj
+1 0 0 1 50 554 Tm /F1 9 Tf (- CameraFollow.cs: Smooth split-screen chase camera follow per player.) Tj
+1 0 0 1 50 540 Tm /F1 9 Tf (- Checkpoint.cs / CheckpointTrigger.cs: Checkpoint data and trigger detection for lap/order validation.) Tj
+1 0 0 1 50 526 Tm /F1 9 Tf (- CarRaceProgress.cs: Lap/checkpoint progress, wrong-checkpoint prevention, fall detection and respawn at last checkpoint.) Tj
+1 0 0 1 50 512 Tm /F1 9 Tf (- TrackInteractable.cs: Power-ups/tiles \(Nitro, Shield, Boost Pad, Jump Pad, Slow Hazard\) and pickup respawn.) Tj
+1 0 0 1 50 498 Tm /F1 9 Tf (- RaceManager.cs: Countdown, race timer, position tracking, win/lose state, scene restart/loading.) Tj
+1 0 0 1 50 484 Tm /F1 9 Tf (- RaceHUD.cs: In-race HUD \(speed, lap, position, timer, power-up\), countdown and winner screen.) Tj
+1 0 0 1 50 470 Tm /F1 9 Tf (- PauseMenu.cs: Pause/resume/restart/main-menu controls.) Tj
+1 0 0 1 50 456 Tm /F1 9 Tf (- MainMenuUI.cs: Main menu, track selection, and How to Play / Controls screen \(English\).) Tj
+ET
+
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+6 0 obj
+<< /Type /Catalog /Pages 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000002881 00000 n 
+0000003017 00000 n 
+0000003074 00000 n 
+trailer
+<< /Size 7 /Root 6 0 R >>
+startxref
+3123
+%%EOF
